@@ -6,7 +6,7 @@ This is a partial roadmap for NotProton. I want to share what I am working on wi
 
 First, I want to listen to feedback. I made some design decisions, I want to see if people like/agree with them. Do people hate the 'CrossOver settings are shown as launch options for a game' decision? That made testing easier for me, but do people find it bothersome? Are there parts of the UI that users find confusing? I'd want to address those things. If there are things that are not terribly hard for me to do but that improve user experience substantially, I want to do those things.
 
-The UI used for patching Steam and deploying CrossOver is not exactly bug free. I'd like to improve it.
+The UI used for patching Steam and deploying CrossOver is not exactly bug free in terms of visual glitches and design issues. I'd like to improve it.
 
 Support for the non-Preview version of CrossOver is coming in the very short term future, with better support for setting environmental variables coming alongside it. Also coming: full support for having multiple copies of CrossOver deployed as Compatibility Tools at the same time. A user will be able to deploy multiple copies of CrossOver and they will show up as separate Compatibility Tools inside Steam.
 
