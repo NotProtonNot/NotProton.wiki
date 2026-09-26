@@ -8,7 +8,7 @@ First, I want to listen to feedback. I made some design decisions, I want to see
 
 The UI used for patching Steam and deploying CrossOver is not exactly bug free. I'd like to improve it.
 
-Support for the non-Preview version of CrossOver is coming in the very short term future, with better support for setting environmental variables coming alongside it. Also coming: full support for having multiple copies of CrossOver deployed as Compatibility Tools at the same time.
+Support for the non-Preview version of CrossOver is coming in the very short term future, with better support for setting environmental variables coming alongside it. Also coming: full support for having multiple copies of CrossOver deployed as Compatibility Tools at the same time. A user will be able to deploy multiple copies of CrossOver and they will show up as separate Compatibility Tools inside Steam.
 
 I will be adding support for the Rosetta version of CrossOver that is included with the FEX version. FEX CrossOver supports letting a user create a Rosetta bottle in addition to FEX bottles. I will present the FEX version of CrossOver as two entries inside the Compatibility tab in Steam - 'FEX <version>' and 'Rosetta <version>'. A user will be able to set that on a per game basis.
 
