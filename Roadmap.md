@@ -1,6 +1,6 @@
 Hello!
 
-This is a partial roadmap for NotProton. I want to share what I am working on without making specific promises about when these things will arrive. I am going to start doing most of my development in public. Expect to see some stuff on the ```dev``` branch in the near future.
+This is a partial roadmap for NotProton. I want to share what I am working on without making specific promises about when these things will arrive. 
 
 **Short term roadmap:**
 
