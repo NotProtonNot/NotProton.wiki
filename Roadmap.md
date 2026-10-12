@@ -6,8 +6,6 @@ This is a partial roadmap for NotProton. I want to share what I am working on wi
 
 First, I want to listen to feedback. I made some design decisions, I want to see if people like/agree with them. Do people hate the 'CrossOver settings are shown as launch options for a game' decision? I think the answer is 'yes' and the plan there is to put a 'box' with that text specifically in the Compatibility page.
 
-I have some bugs to fix in the patcher UI, such as it not shutting Steam down during patching.
-
 The next major release will include support for custom versions of CrossOver. A user can modify CrossOver to use an alternative version of DXMT/add game specific fixes and give that version of CrossOver a user specified name, which will appear in the Compatibility UI. I also plan to add the ability to select specific runtime versions (DXMT, etc) in the compatibility UI. A user can select the location of the specific version of DXMT/D3DMetal/etc that they want to use on a per game basis, without having to modify CrossOver.
 
 
