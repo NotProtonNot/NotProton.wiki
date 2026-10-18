@@ -11,7 +11,7 @@ The next major release will include support for custom versions of CrossOver. A 
 
 I want to add support for global default settings. I plan to put this in the Preferences - Compatibility tab for Steam itself. This would allow a user to set something such as 'turn on AVXV2 for all Windows games' and have that apply to any Windows title that they did not explicitly disable that for.
 
-I have a clever, experimental (and optional) feature that fixes a _long_ running annoyance of mine. I have a way to create a macOS full screen 'game space' for a game, at the time the game starts. I also have a way for a user to set the maximum resolution that the game sees _without_ modifying the resolution of the Mac itself. It's quite cool. It's also quite early, but is high on my priority list as it improves QOL quite a bit. No more SwitchResX.
+I have a clever, experimental (and optional) feature that fixes a _long_ running annoyance of mine. I have a way to create a macOS full screen 'game space' for a game, at the time the game starts. I also have a way for a user to set the maximum resolution that the game sees _without_ modifying the resolution of the Mac itself. It's quite cool. It's reasonably far along in development. A big lift, but is high on my priority list as it improves QOL quite a bit. No more SwitchResX.
 
 ---
 
