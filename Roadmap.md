@@ -4,15 +4,19 @@ This is a partial roadmap for NotProton. I want to share what I am working on wi
 
 **Short term roadmap:**
 
-The entire plugin system (as it exists today) has shipped in 1.3.0. I'll be taking a couple days off now, minus any urgent bug fixes and support for new versions of Steam and CrossOver, as they become available. Once those few days are over....
+The base feature set of the plugin system has shipped in 1.3.0. I'll be taking a couple days off now, minus any urgent bug fixes and support for new versions of Steam and CrossOver, as they become available. Once those few days are over....
 
-I'm going to pay down a lot of technical debt. Parts of NotProton are implemented in ways that were expedient at the time but are a burden to me now - some parts will get partial rewrites, one component will get an entire rewrite. All existing functionality will be maintained, this isn't really a user facing change.
+I have some more plugin work, but small mostly stuff. Work to allow a plugin to specify a specific CrossOver version as being what it was tested against and show a warning if the version is newer/older (and to specify which of those it wants an alert shown for - generally 'newer') to the user. This is intended for plugins that fix game-specific issues, since a CrossOver update may solve the issue in question the correct way.
 
-I want to solve the known outstanding annoyances. I'm going to do more work on outstanding controller issues. As part of the work on 'paying down technical debt', I'm going to NotProton and Big Picture so that titles launched through NotProton will behave correctly.
+I will be adding in a UI to _install_ plugins inside of NotProton and reworking the plugin UI in the app, which is horrid and very temporary. 
+
+User control over default plugin settings will come as well. A user will be able to go into Settings - Compatibility and say 'I want all game specific fixes from X developer to run by default for games that need them' and to pick specific plugins that they want enabled on all games, which is useful for controller-related plugins. Currently, the plugin system is _early_. The reason this functionality is missing from the UI in 1.3.0 is that I don't have a way to verify that the developer is who they say they are - that a new plugin that shows up in the same developer's name should be trusted as having came from the same source, but I am working on inoffensive ways to solve that problem. 
+
+With that out of the way - it sounds like more work than it is....I'm going to pay down a lot of technical debt. Parts of NotProton are implemented in ways that were expedient at the time but are a burden to me now - some parts will get partial rewrites, one component will get an entire rewrite. All existing functionality will be maintained, this isn't really a user facing change.
+
+I want to solve the known outstanding annoyances. I'm going to do more work on outstanding controller issues. As part of the work on 'paying down technical debt', I plan to fix the numerous issues with Big Picture mode.
 
 Also, NotProton will finally become a signed application. My current plan is to deal with Apple developer paperwork in late December/early January. 
-
-I'll also - finally - write better documentation (about the project itself). That's short term. 
 
 **Medium term Roadmap:**
 
