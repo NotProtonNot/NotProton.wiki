@@ -51,7 +51,7 @@ patch = winegstreamer.dll/x86_64: 31 d2 e8 ?? ?? ?? ?? 85 c0 75=eb
 patch = winegstreamer.dll/arm64:  e0 03 13 aa ?? ?? ?? 94 60=1f 00=20 00=03 34=d5
 ```
 
-Our (fake) patch now applies to both the x86_64/Rosetta version of CrossOver’s winegstreamer.dll and the arm64/FEX version. You can also target a 32 bit component that is loaded by a game process, the ‘tag’ for that is i386. If you leave the tag off, the patch is tried on every architecture. For CrossOver’s components that’s almost always a mistake.
+Our (fake) patch now applies to both the x86_64/Rosetta version of CrossOver’s winegstreamer.dll and the arm64/FEX version. You can also target a 32 bit component that is loaded by a game process, the ‘tag’ for that is i386. If you leave the tag off, the patch is tried on every architecture. For CrossOver’s components, that’s almost always a mistake.
 
 ## Yes, you can patch game components
 
