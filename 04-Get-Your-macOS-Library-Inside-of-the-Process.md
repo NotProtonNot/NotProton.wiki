@@ -2,11 +2,12 @@ With the baby plugins out of the way, let’s get to the fun stuff.
 
 A Windows game running under Crossover is, from macOS's point of view, just another macOS process. It has libraries from Apple and CodeWeavers loaded and will happily load one more library if you ask it nicely. If you have macOS code that was born to be inside that process, I have a solution for that.
 
-Some things you can do with this: draw a HUD over a game, hook Metal calls to measure them or change them (perhaps to work around a bug), capture frames, or replace a library that CrossOver ships with, such as MoltenVK.
+Some things you can do with this: draw a HUD over a game, hook Metal calls to measure them or change them (perhaps to work around a bug), capture frames, or replace a library that CrossOver ships with, such as MoltenVK - though the variant feature is a better fit for that.
 
 This is the wrong approach if:
 - You only need to change a few bytes of existing code. That’s a patch - refer to the documentation on Patches.
 - Your code needs to call Windows APIs from inside of the game. Refer to ‘Loading a Windows DLL’ for how to solve that problem.
+- You are providing a replacement for an entire Wine component. That is a variant. Refer to the variant documentation.
 
 Here’s a config:
 
