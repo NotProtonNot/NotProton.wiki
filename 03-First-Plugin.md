@@ -1,4 +1,4 @@
-# 2. Getting started
+# Getting started
 
 The smallest type of plugin is a switch in Steam that sets one environment variable for one game. There are titles that need giant blocks of text pasted into the Launch Options box in order to function. A very tiny plugin can do that instead. This gives me an opportunity to go over the syntax of a plugin.
 
