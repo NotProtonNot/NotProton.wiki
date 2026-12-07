@@ -73,7 +73,7 @@ A running game is several processes: the game, but also Wine's helpers and anyth
 
 Rosetta Wine is an x86_64 program and was built with the entitlement that allows `DYLD_` variables through. NotProton puts your library on `DYLD_INSERT_LIBRARIES` and macOS loads it as the process starts, the ordinary way.
 
-FEX CrossOver is very different. Wine is an arm64 process and was not built with the entitlement that lets `DYLD_` variables through, so macOS throws `DYLD_INSERT_LIBRARIES` away. So NotProton loads your library the hard way: the run script passes along a list of what to load in `NOTPROTON_PLUGIN_LIBS`, NotProton’s patched `ntdll` loads a small helper called `npload.so` (every prefix has a copy), and the helper calls `dlopen` on each path in order. Your library needs arm64 code.
+FEX CrossOver is very different. Wine is an arm64 process and was not built with the entitlement that lets `DYLD_` variables through, so macOS rudely throws `DYLD_INSERT_LIBRARIES` away. So NotProton loads your library the hard way: the run script passes along a list of what to load in `NOTPROTON_PLUGIN_LIBS`, NotProton’s patched `ntdll` loads a small helper called `npload.so` (every prefix has a copy), and the helper calls `dlopen` on each path in order. Your library needs arm64 code.
 
 There are some very important differences between Rosetta Wine and FEX Wine that a developer should keep in mind:
 
