@@ -1,3 +1,5 @@
+## Overview
+
 This documentation is intended for humans. It is intended to provide an overview of the plugin system without making any assumptions about the skill level of the developer. 
 
 The NotProton plugin system is complex. This is mostly on account of the system not being one system. There are multiple different components that enable a developer to make very different things.
